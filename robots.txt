@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ultratertwist19.github.io/audacity-offline-installer-windows-macos-linux-setup/sitemap.xml
